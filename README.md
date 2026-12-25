@@ -63,3 +63,6 @@ anexa os artefatos na release do GitHub.
 ## Licença
 
 GPL-3.0, como o resto da rede.
+
+O software é entregue **"como está"**, sem garantia e sem responsabilidade dos mantenedores pelo uso
+que terceiros fazem dele — ver [`DISCLAIMER.md`](DISCLAIMER.md).
